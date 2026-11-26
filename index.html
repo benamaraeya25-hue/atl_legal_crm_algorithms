@@ -66,7 +66,7 @@ pre{background:var(--surface);border:1px solid var(--rule);border-radius:8px;pad
 </section>
 
 <section id="solution">
-<h2>Our Solution</h2>
+<h2>Solution</h2>
 <p>A small Python package, <code>caselaw</code>, with three tasks, each solved by at least three hand-written approaches: <b>sort</b> passages by date, <b>look up</b> a passage by key, and <b>search</b> by keyword returning the top ten. A command-line tool lets a reviewer run each task with any method and see the time taken; benchmark scripts reproduce every number and chart on this page from scratch.</p>
 <p>Reviewers can: run <code>python -m caselaw.cli search "equal protection"</code> and choose the method; run <code>pytest</code> for the 68 tests; or run <code>bash benchmarks/run_all.sh</code> to regenerate results.</p>
 </section>
@@ -129,7 +129,7 @@ pre{background:var(--surface);border:1px solid var(--rule);border-radius:8px;pad
 
 <section id="demo">
 <h2>Demo / Visualizations</h2>
-<p>Real output from the command-line tool (100,000 passages; the index is built once, then each query is fast):</p>
+<p>Output from the command-line tool (100,000 passages; the index is built once, then each query is fast):</p>
 <pre>$ python -m caselaw.cli search "equal protection" --k 3 --passages 100000
 100,000 passages | method: index-heap | words: ['equal', 'protection']
 index built in 1.30 s (once); query took 0.4 ms
@@ -162,12 +162,11 @@ looking up '329 U.S. 1' among 8,083 citations
 </ul>
 </section>
 
-<section id="resources">
+<<section id="resources">
 <h2>Resources</h2>
 <ul>
 <li><a href="https://github.com/benamaraeya25-hue/atl_legal_crm_algorithms">GitHub repository</a></li>
 <li><a href="docs/PAPER.md">Technical paper</a></li>
-<li><a href="presentation/">Presentation slides</a></li>
 <li><a href="docs/DATASET.md">Dataset documentation</a> · <a href="docs/PSEUDOCODE.md">Pseudocode</a> · <a href="results/">Raw results (CSV)</a></li>
 </ul>
 </section>
