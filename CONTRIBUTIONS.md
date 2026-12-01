@@ -12,7 +12,5 @@ Individual project: **Eya Ben Amara** (CPS 3440, Fall 2026).
 
 ## Use of generative AI (course policy)
 
-Claude (Anthropic) was used as an assistant while building this project: drafting code, benchmark scripts, and
-first drafts of documents. **The author must review and be able to explain and defend every part**, and must
-state in the final submission exactly how AI was used, as the instructor's generative-AI policy requires.
-Edit this section to describe your real use before submitting.
+Claude was used as an assistant while building this project: drafting code, benchmark scripts, and
+first drafts of documents. The choice of algorithms was mine and Claude handled the coding part.
